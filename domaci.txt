@@ -1,0 +1,5 @@
+1. ovaj domaci mora biti na git-u
+2.pronadjite neki dizajn na netu i sredite sajt
+ -trenutnu prognozu
+ -prognozu za sl 3 dana
+ - dugorocnu prognozu za (30 dana)

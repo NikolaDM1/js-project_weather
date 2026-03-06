@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+
+<div class="app">
+
+    <div class="card" id="card">
+        <h1 id="city-name">Belgrade</h1>
+        <h2 id="temperature">--°C</h2>
+        <p id="condition">Condition</p>
+
+        <div class="buttons">
+            <button id="change-location">Change Location</button>
+            <button id="showWeatherForMyLocation">Use My Location</button>
+        </div>
+    </div>
+
+    <div class="forecast" id="forecast-container">
+        <!-- Forecast cards se ubacuju preko JS -->
+    </div>
+
+</div>
+
+<script src="./dist/bundle.js"></script>
+</body>
+</html>
